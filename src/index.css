@@ -1,0 +1,7 @@
+@layer mui, tailwind-utilities;
+
+@import "tailwindcss";
+
+@layer tailwind-utilities {
+  @tailwind utilities;
+}
