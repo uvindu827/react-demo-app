@@ -26,8 +26,8 @@ return (
         <div className="bg-slate-700/50 rounded-xl p-6 mb-8 border border-slate-600/50">
           <div className="mb-8">
             <Button variant="contained" size='large' color='success'>
-            <span className='font-bold'>Users</span>
-          </Button>
+              <span className='font-bold'>Users</span>
+            </Button>
           </div>
           
           <p className="text-slate-400 text-xs">
